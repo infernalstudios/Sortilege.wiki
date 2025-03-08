@@ -1,5 +1,3 @@
-# Home
-
 ## About
 
 **Sortilege** is a mod for Minecraft Java which aims to offer all kinds of tweaks and additions to the existing magic system, in an attempt to fix, improve, and integrate it better.
