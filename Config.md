@@ -22,5 +22,3 @@ Everytime the configs are reloaded, Sortilege will print debug information for e
 Some features need to be configured using a datapack, for example the new recipe types.
 
 Watch [this video](https://www.youtube.com/embed/R6vFbqYmET4?si=wlRwD7t66_J8khX_) to get a grasp on how datapacks work.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/R6vFbqYmET4?si=wlRwD7t66_J8khX_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
