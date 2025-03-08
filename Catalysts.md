@@ -1,0 +1,40 @@
+< [Back to homepage](Home)
+
+***
+
+To reduce randomness in enchanting, a new slot has been added to the enchanting table screen. It only shows up when an enchantable item is placed in the first slot.
+
+By placing certain items in this slot, you can influence which enchantments will show up in your enchanting choices. A catalyst being applied to a choice is shown by a green crystal border around the corresponding button.
+
+By default, only enchanted books can be placed here. They will add one of their enchantments to the ones you'd get otherwise, without consuming themselves.
+
+## Configuration
+
+### 1. Modifying catalyst logic
+
+Config options:
+- `enchanting.catalyst.activation_chance`: Number between 0 and 1. Chance for catalysts to activate in each enchanting choice. 0 means never, 1 means always, 0.5 means 50% chance, ... Keep in mind a different random number is generated for each of the 3 options, so you technically have thrice the chance to have at least one modified choice show up.
+
+- `enchanting.catalyst.allow_books`: Boolean (`true` or `false`). Whether or not books can be used as catalysts, with the aforementioned effect. Disabling this when no other catalyst is defined will effectively disable the feature and hide the slot.
+
+- `enchanting.catalyst.show_in_tooltips`: Boolean. Whether or not catalysts should have a tooltip displaying the enchantements they provide.
+
+### 2. Adding new catalysts
+
+Making any item be usable as a catalyst must be done via datapack files.
+
+Add a file in `data/<namespace>/recipes/` with the following format. The name of the file can technically be anything you want, but I recommend setting it to the name of the associated item (for example here, `blaze_rod.json`).
+
+```json
+
+```
+> With this file, blaze rods will offer `Fire Aspect`, `Fire Protection`, `Flame` and `Brazier`.
+
+- `item`: The id of the catalyst item.
+- `enchantments`: a list of enchantment ids the catalyst can offer. Any non existing enchantment will be ignored.
+
+Simply type `/reload` to load your fresh new catalyst in game. Data driven catalysts will consume their item on successful use.
+
+### 3. Assets
+
+If you are a resource pack maker and wish to change the look of the slot or choice border, the file is located at `assets/sortilege/textures/gui/catalyst.png`
