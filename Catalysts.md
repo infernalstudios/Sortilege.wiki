@@ -26,7 +26,16 @@ Making any item be usable as a catalyst must be done via datapack files.
 Add a file in `data/<namespace>/recipes/` with the following format. The name of the file can technically be anything you want, but I recommend setting it to the name of the associated item (for example here, `blaze_rod.json`).
 
 ```json
-
+{
+  "type": "sortilege:enchanting_catalyst",
+  "item": "minecraft:blaze_rod",
+  "enchantments": [
+    "minecraft:fire_aspect",
+    "minecraft:flame",
+    "minecraft:fire_protection",
+    "sortilege:brazier"
+  ]
+}
 ```
 > With this file, blaze rods will offer `Fire Aspect`, `Fire Protection`, `Flame` and `Brazier`.
 
