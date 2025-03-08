@@ -66,7 +66,7 @@ __Compat__: If you are playing with [End's Phantasm](https://www.curseforge.com/
 
 ## Bounties
 
-When killing a monster, there is a chance it will drop bonsu experience, to make combat a bit more rewarding in terms of xp.
+When killing a monster, there is a chance it will drop bonus experience, to make combat a bit more rewarding in terms of xp.
 
 What mobs this can happen with is controlled by an entity tag, `sortilege:bounties`. By default, this tag acts as a blacklist.
 
