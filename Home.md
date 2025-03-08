@@ -22,7 +22,6 @@ Below are listed all the features added by the mod, as well as their associated 
 - Experience & Death
   - [Leveling changes](Leveling)
   - [xp keeping](xp-keeping)
-  - [Bounties](Bounties)
   - [Better keepInventory](Keepinv)
   - [Recipe locks](Recipe-locks)
 
