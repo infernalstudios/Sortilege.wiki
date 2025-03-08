@@ -12,21 +12,21 @@ To ask for help, suggest new features, or watch development, join the [Discord s
 
 Below are listed all the features added by the mod, as well as their associated configuration options.
 
-- [Configuration](config.md)
+- [Configuration](Config)
 
 - Enchanting
-  - [Limits](limits.md)
-  - [Catalysts](catalysts.md)
-  - [New enchantments](new-enchants.md)
+  - [Limits](Limits)
+  - [Catalysts](Catalysts)
+  - [New enchantments](New-enchants)
 - Brewing
-  - [Antidotes](antidotes.md)
-  - [Data driven recipes](brewing-data.md)
+  - [Antidotes](Antidotes)
+  - [Data driven recipes](Brewing-data)
 - Experience & Death
-  - [Leveling changes](leveling.md)
-  - [xp keeping](xp-keeping.md)
-  - [Bounties](bounties.md)
-  - [Better keepInventory](keepinv.md)
-  - [Recipe locks](recipe-locks.md)
+  - [Leveling changes](Leveling)
+  - [xp keeping](xp-keeping)
+  - [Bounties](Bounties)
+  - [Better keepInventory](Keepinv)
+  - [Recipe locks](Recipe-locks)
 
-- [Staffs](staffs.md)
+- [Staffs](Staffs)
 
