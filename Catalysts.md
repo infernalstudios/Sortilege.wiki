@@ -8,6 +8,8 @@ By placing certain items in this slot, you can influence which enchantments will
 
 By default, only enchanted books can be placed here. They will add one of their enchantments to the ones you'd get otherwise, without consuming themselves.
 
+![Catalyst Demo](https://cdn.modrinth.com/data/cached_images/421fda14c28c28abac712ba315d22c5324c3442f.png)
+
 ## Configuration
 
 ### 1. Modifying catalyst logic
