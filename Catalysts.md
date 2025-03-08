@@ -13,11 +13,11 @@ By default, only enchanted books can be placed here. They will add one of their 
 ### 1. Modifying catalyst logic
 
 Config options:
-- `enchanting.catalyst.activation_chance`: Number between 0 and 1. Chance for catalysts to activate in each enchanting choice. 0 means never, 1 means always, 0.5 means 50% chance, ... Keep in mind a different random number is generated for each of the 3 options, so you technically have thrice the chance to have at least one modified choice show up.
+- `enchantments.enchant_catalyst.catalyst_activation_chance`: Number between 0 and 1. Chance for catalysts to activate in each enchanting choice. 0 means never, 1 means always, 0.5 means 50% chance, ... Keep in mind a different random number is generated for each of the 3 options, so you technically have thrice the chance to have at least one modified choice show up.
 
-- `enchanting.catalyst.allow_books`: Boolean (`true` or `false`). Whether or not books can be used as catalysts, with the aforementioned effect. Disabling this when no other catalyst is defined will effectively disable the feature and hide the slot.
+- `enchantments.enchant_catalyst.allow_books`: Boolean (`true` or `false`). Whether or not books can be used as catalysts, with the aforementioned effect. Disabling this when no other catalyst is defined will effectively disable the feature and hide the slot.
 
-- `enchanting.catalyst.show_in_tooltips`: Boolean. Whether or not catalysts should have a tooltip displaying the enchantements they provide.
+- `enchantments.enchant_catalyst.show_in_tooltip`: Boolean. Whether or not catalysts should have a tooltip displaying the enchantements they provide.
 
 ### 2. Adding new catalysts
 
