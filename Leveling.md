@@ -63,3 +63,21 @@ If 0, disables experience gain as a whole.
 If negative, disables the feature.
 
 __Compat__: If you are playing with [End's Phantasm](https://www.curseforge.com/minecraft/mc-mods/phantasm), this also ensures Crystalline tools have a cap to their speed boost.
+
+## Bounties
+
+When killing a monster, there is a chance it will drop bonsu experience, to make combat a bit more rewarding in terms of xp.
+
+What mobs this can happen with is controlled by an entity tag, `sortilege:bounties`. By default, this tag acts as a blacklist.
+
+- `experience.bounties.tag_is_whitelist`
+
+Boolean. If set to true, the aforementioned tag will instead act as a whitelist. Keep in mind that no matter what, only hostile entities are able to trigger bounties, no matter this tag.
+
+- `experience.bounties.value`
+
+Positive integer. Amount of extra experience points dropped when a bounty happens.
+
+- `experience.bounties.chance`
+
+Number between 0 and 1. Chance for a bounty to happen everytime you kill a valid entity. 0 means never and disables the feature, 1 means always, 0.05 means a 5% chance, aka 1/20 in average.
