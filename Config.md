@@ -1,6 +1,8 @@
 < [Back to homepage](Home)
 
-# Configuration
+
+***
+
 
 Most features use one of the following two ways to handle configuration. To see how to configure one specific feature, take a look at its page.
 
