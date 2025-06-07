@@ -10,6 +10,14 @@ Depending on the configuration used, staffs can be set to require and use experi
 
 Sortilege adds several enchantments that can be applied to staffs. Look at [this page](New-enchants) to learn more.
 
+## Cosmetic
+
+Staffs can be died in a craftign table, just like leather armor. Died staffs will display a small colored socket on their handle, and their beam will be colored.
+
+This color overrides any color enchantments would provide.
+
+Staffs tagged as `sortilege:staffs/no_dye_overlay` will not have their texture altered.
+
 ## Overcharge
 
 As said above, staffs consume durability and/or experience when used. As a player, if you do not want to pay this way, you can use a feature called **overcharging**.
