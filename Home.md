@@ -20,6 +20,7 @@ Below are listed all the features added by the mod, as well as their associated 
   - [Antidotes](Antidotes)
   - [Recipes](Brewing-recipes)
   - [Data driven potions](Data-potions)
+  - [Cauldron](Cauldron)
 - Experience & Death
   - [Leveling changes](Leveling)
   - [xp keeping](xp-keeping)
