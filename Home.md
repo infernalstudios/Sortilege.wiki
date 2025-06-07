@@ -18,12 +18,14 @@ Below are listed all the features added by the mod, as well as their associated 
   - [New enchantments](New-enchants)
 - Brewing
   - [Antidotes](Antidotes)
-  - [Data driven recipes](Brewing-data)
+  - [Recipes](Brewing-recipes)
+  - [Data driven potions](Data-potions)
 - Experience & Death
   - [Leveling changes](Leveling)
   - [xp keeping](xp-keeping)
   - [Better keepInventory](Keepinv)
   - [Recipe locks](Recipe-locks)
-
-- [Staffs](Staffs)
+- Equipment
+  - [Staffs](Staffs)
+  - [Misc](Misc)
 
