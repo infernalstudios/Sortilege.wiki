@@ -53,7 +53,7 @@ Map of item ids to integers. Items whose id is in this will be usable to overcha
 ## Configuration
 ### 1. Config file
 
-With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the configuration file, with this format (such an object must be added to the `"equipment.staffs.entries"` option):
+With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the configuration file, with this format (such an object must be added to the `equipment.staffs.entries` * option):
 
 ```json
 {
