@@ -8,9 +8,17 @@ By placing certain items in this slot, you can influence which enchantments will
 
 By default, only enchanted books can be placed here. They will add one of their enchantments to the ones you'd get otherwise, without consuming themselves.
 
-![Catalyst Demo](https://cdn.modrinth.com/data/cached_images/421fda14c28c28abac712ba315d22c5324c3442f.png)
-
 ## Configuration
+
+### 0. Overriding default enchanting
+
+- `enchantments.enchant_catalyst.override_default_enchanting`
+
+Boolean. If true, enchanting tables will *not* generate any enchantment possibilities for items put inside. To enchant things, you must use a catalyst (or an enchanted book), and only the enchantments it provides will be obtainable.
+
+Not fully intended for regular gameplay, as no catalyst is included in Sortilege by default, aside from books.
+
+If you wish to use this, it is recommended to define custom catalysts.
 
 ### 1. Modifying catalyst logic
 
