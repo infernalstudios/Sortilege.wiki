@@ -10,6 +10,38 @@ Depending on the configuration used, staffs can be set to require and use experi
 
 Sortilege adds several enchantments that can be applied to staffs. Look at [this page](New-enchants) to learn more.
 
+## Overcharge
+
+As said above, staffs consume durability and/or experience when used. As a player, if you do not want to pay this way, you can use a feature called **overcharging**.
+
+In your inventory, right clicking with lapis lazuli on a staff (like how you would put items in a bundle) will add charges to it. When a staff is used, if it has any charge left, it will first consume it, negating other types of costs.
+
+- `equipment.staffs.overcharge.max_overcharge`
+
+Positive integer. How many charges any staff can hold at once. Further overcharging will be prevented.
+
+Set to 0 to disable overcharging as a whole.
+
+- `equipment.staffs.overcharge.bar_color`
+
+Hexadecimal formatted number, representing an rgb color. Which color the bar showing overcharge should be.
+
+This bar is visible below the durability bar.
+
+- `equipment.staffs.overcharge.free_durability`
+
+Boolean. If true, overcharged staffs will not be damaged on use.
+
+- `equipment.staffs.overcharge.free_experience`
+
+Boolean. If true, overcharged staffs will not consume nor require xp to use.
+
+*By setting this to true and giving staffs a ridiculously high experience cost, you can get overcharging to act as a mana bar, since staffs won't be usable without it.*
+
+- `equipment.staffs.overcharge.ingredients`
+
+Map of item ids to integers. Items whose id is in this will be usable to overcharge staffs, and the associated number is how much overcharge they give.
+
 ## Configuration
 ### 1. Config file
 
