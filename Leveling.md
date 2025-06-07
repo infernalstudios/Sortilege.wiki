@@ -81,3 +81,7 @@ Positive integer. Amount of extra experience points dropped when a bounty happen
 - `experience.bounties.chance`
 
 Number between 0 and 1. Chance for a bounty to happen everytime you kill a valid entity. 0 means never and disables the feature, 1 means always, 0.05 means a 5% chance, aka 1/20 in average.
+
+## Unexperienced mobs
+
+Any entity type tagged as `sortilege:unexperienced` will never drop experience on death, no matter the cause. Can be useful if you wish to change the role experience has by disabling getting it from common enemies like zombies.
