@@ -13,7 +13,7 @@ Sortilege adds several enchantments that can be applied to staffs. Look at [this
 ## Configuration
 ### 1. Config file
 
-With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the configuration file, with this format (such an object must be added to the `"entries"` option):
+With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the configuration file, with this format (such an object must be added to the `"equipment.staffs.entries"` option):
 
 ```json
 {
@@ -70,7 +70,7 @@ All the entries are optional, and have a default value if they are not set.
 
 ---
 
-Here is an example of `staff.entries` keeping the netherite staff, changing the color of the diamond one to be blue, and adding one made of amethyst:
+Here is an example of `equipment.staff.entries` keeping the netherite staff, changing the beam color of the diamond one to be blue, and adding one made of amethyst:
 
 ```json
 "entries": [
@@ -110,20 +110,23 @@ Here is an example of `staff.entries` keeping the netherite staff, changing the 
 
 ### 2. Assets
 
-You need to add all assets for the staffs you add yourself. This is slightly annoying, but it gives you full power over what your staffs look like and how they behave.
+From version 1.7 and upwards, you only need to provide Sortilege with the texture of your staffs. Models and translations will be handled automatically, but you can make custom ones if you want your staffs to look or read differently from the defaults.
 
 ---
 
-Here is an example to add a basic texture and model to a staff with id `example_staff`. Create a new resource pack, and then add the following files at the specified locations:
+To give your staff a texture, create a new resource pack, and then add the following file at the specified location. Replace instances of example_staff with your staff's id (as defined in the configs):
 
 `assets/sortilege/textures/item/example_staff.png`
 > Here goes the texture for your staff. It can be any size you want, but should stay a power of 2. Minecraft uses 16x16 for its textures, so I recommend using the same size.
 
 > You are allowed to take the texture of one of the base staffs and edit it, including in a public modpack, as long as you do not claim the texture your own.
 
+---
+### *Optional:*
+
 `assets/sortilege/models/item/example_staff.json`
 
-> Here goes the item model. The following will make it look the same way as the default staffs:
+> Here goes the item model. The following will make it look the same way as the default staffs, and is what is used if you do not make such a file:
 
 > ```json
 > {
@@ -133,6 +136,18 @@ Here is an example to add a basic texture and model to a staff with id `example_
 >   }
 > }
 > ```
+
+`assets/sortilege/lang/en_us.json`
+
+> In case you want to give your staff a custom name. If not precised, this will simply default to the staff's id, but properly capitalized.
+
+> ```json
+> {
+>   "item.sortilege.example_staff": "Example Staff"
+> }
+> ```
+
+> If you have several staffs, all the translations go in the same file. Just add more entries like the one above.
 
 ### 3. Data
 
