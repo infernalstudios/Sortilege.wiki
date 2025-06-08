@@ -12,11 +12,17 @@ The witch hat can be worn in place of your helmet, increasing your experience ga
 
 It can be repaired with phantom membrane.
 
-- `experience.witch_hat.enable`: Boolean. If set to `false`, the item won't be registered at all, meaning it won't appear in creative tabs or in `/give`, and won't be obtainable in any way. Unless you have a good reason to disable this, keep it enabled.
+- `experience.witch_hat.enable *`
 
-- `experience.witch_hat.drop_chance`: Number between 0 and 1. Chance for witches to drop their hat when killed. 0 means never, 1 means always, 0.5 means 50% chance, ... This drop chance is not affected by looting.
+Boolean. If set to `false`, the item won't be registered at all, meaning it won't appear in creative tabs or in `/give`, and won't be obtainable in any way. Unless you have a good reason to disable this, keep it enabled.
 
-- `experience.witch_hat.xp_bonus`: Positive number. Amount of extra experience points dropped when killing a monster with a witch hat equipped.
+- `experience.witch_hat.drop_chance`
+
+Number between 0 and 1. Chance for witches to drop their hat when killed. 0 means never, 1 means always, 0.5 means 50% chance, ... This drop chance is not affected by looting.
+
+- `experience.witch_hat.xp_bonus`
+
+Positive number. Amount of extra experience points dropped when killing a monster with a witch hat equipped.
 
 ## Increased enchanting costs
 
