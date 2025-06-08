@@ -12,7 +12,7 @@ The witch hat can be worn in place of your helmet, increasing your experience ga
 
 It can be repaired with phantom membrane.
 
-- `experience.witch_hat.enable *`
+- `experience.witch_hat.enable` *
 
 Boolean. If set to `false`, the item won't be registered at all, meaning it won't appear in creative tabs or in `/give`, and won't be obtainable in any way. Unless you have a good reason to disable this, keep it enabled.
 
