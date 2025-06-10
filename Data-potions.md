@@ -90,6 +90,8 @@ This model must be a valid item model json file.
 
 If such a model exists and is found, it will be used in place of the default vanilla one.
 
+---
+
 Additionally, long and strong potion variants have a built in model change. It is used only if no override described above is found.
 
 ![Texture Demo](https://media.discordapp.net/attachments/968987926790832158/1381978194533416960/image.png?ex=68497afd&is=6848297d&hm=d672a6f74ca013040d746c7858a363988a8c35935ab68ca153f2ec1fb3a1e18a&=&format=webp&quality=lossless)
