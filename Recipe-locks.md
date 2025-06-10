@@ -10,6 +10,10 @@ Currently, recipes can be locked behind **experience levels** or **advancements*
 
 __Compat__: Because advancements can be granted through in game commands, mods such as [Questlog](https://modrinth.com/mod/questlog) can use this feature to lock recipes behind quests (just make a dummy, non obtainable, non displayed advancement, grant it as a quest reward, and make it the lock for the desired recipe).
 
+__Compat__: Locked recipes are displayed in [EMI](https://modrinth.com/mod/emi) too (as are all of Sortilege's new recipe types).
+
+![EMI Lock Demo](https://media.discordapp.net/attachments/893530735728816188/1381737361855221810/image.png?ex=68494372&is=6847f1f2&hm=2c624bad8619a3d9feb7337e13dfb239fd5d35bc03f9a0a4d511a5aebee99215&=&format=webp&quality=lossless&width=825&height=434)
+
 ## Configuration
 
 All recipe locks are defined through the config file, at `experience.recipe_locks`.
