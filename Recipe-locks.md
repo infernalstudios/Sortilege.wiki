@@ -34,10 +34,10 @@ Theoretically, any crafting table recipe can be locked, as long as it has a vali
   "minecraft:beacon": "minecraft:nether/summon_wither"
 }
 ```
-> With this: 
->
-> The recipe of id `minecraft:ender_eye` will be locked behind level 30.
->
-> The recipe of id `minecraft:beacon` behind the advancement `minecraft:nether/summon_wither` (Granted when a player summons a Wither by vanilla).
+With this: 
+
+- The recipe of id `minecraft:ender_eye` will be locked behind level 30.
+
+- The recipe of id `minecraft:beacon` behind the advancement `minecraft:nether/summon_wither` (Granted when a player summons a Wither by vanilla).
 
 > Keep in mind that the id of a recipe is not necessarily the id of the item it crafts. For instance, the recipe to dye leather items is `minecraft:armor_dye`.
