@@ -75,3 +75,21 @@ Positive integer. Defaults to `brewing.potion.cooldown`. Defines a custom cooldo
 - `create`
 
 Boolean. Defaults to false.
+
+## Assets
+
+So yes, changing how potions *act* is good. But while we are at it, why not be able to change how they *look* too?
+
+When rendering, potion items containing `modid:potionid` will attempt to look for a model and texture in `assets/<modid>/models/potions/<potionid>.json`.
+
+This model must be a valid item model json file.
+
+> For splash/lingering potions, the model will be searched in the subfolder splash/lingering.
+>
+> For example, the potion item containing `minecraft:long_poison` will look for `assets/minecraft/models/potions/long_poison.json`, while the splash potion item containing that same potion will look for `assets/minecraft/models/potions/splash/long_posion.json`
+
+If such a model exists and is found, it will be used in place of the default vanilla one.
+
+Additionally, long and strong potion variants have a built in model change. It is used only if no override described above is found.
+
+![Texture Demo](https://media.discordapp.net/attachments/968987926790832158/1381978194533416960/image.png?ex=68497afd&is=6848297d&hm=d672a6f74ca013040d746c7858a363988a8c35935ab68ca153f2ec1fb3a1e18a&=&format=webp&quality=lossless)
