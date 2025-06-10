@@ -64,3 +64,21 @@ or
 If the key is item, that item will be the recipe's output.
 
 If the key is potion, the container from the input will stay the same, but the potion inside will be changed.
+
+## Examples
+
+```json
+{
+  "type": "sortilege:brewing",
+  "input": {
+    "item": "minecraft:glass_bottle"
+  },
+  "ingredient": {
+    "item": "minecraft:echo_shard"
+  },
+  "output": {
+    "item": "minecraft:experience_bottle"
+  }
+}
+```
+> Brewing Echo Shards into Glass Bottles turns them into Experience Bottles (built in).
