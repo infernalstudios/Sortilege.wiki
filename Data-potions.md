@@ -90,6 +90,8 @@ This model must be a valid item model json file.
 
 If such a model exists and is found, it will be used in place of the default vanilla one.
 
+And of course, this all works with custom data driven potions.
+
 ---
 
 Additionally, long and strong potion variants have a built in model change. It is used only if no override described above is found.
