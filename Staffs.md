@@ -12,7 +12,7 @@ Sortilege adds several enchantments that can be applied to staffs. Look at [this
 
 ## Cosmetic
 
-Staffs can be died in a crafting table, just like leather armor. Died staffs will display a small colored socket on their handle, and their beam will be colored.
+Staffs can be died in a crafting table, just like leather armor. Dyed staffs will display a small colored socket on their handle, and their beam will be colored.
 
 This color overrides any color enchantments would provide.
 
