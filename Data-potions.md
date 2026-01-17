@@ -4,7 +4,7 @@
 
 The way potions work in vanilla is, to me, lacking. So let's tweak it to hell and back. And because I know nobody will agree on what I did is good, you can tweak it to your heart's content.
 
-__td;lr__ All potions last for longer, stack to 8 and are faster to drink, but go on a short cooldown after being used.
+__tl;dr__ All potions last for longer, stack to 8 and are faster to drink, but go on a short cooldown after being used.
 
 ## Configuration
 
