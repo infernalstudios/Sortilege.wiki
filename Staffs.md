@@ -20,7 +20,7 @@ Staffs tagged as `sortilege:staffs/no_dye_overlay` will not have their texture a
 
 ## Overcharge
 
-As said above, staffs consume durability and/or experience when used. As a player, if you do not want to pay this way, you can use a feature called **overcharging**.
+As said above, staffs consume durability and/or experience when used. As a player, if you do not want to play this way, you can use a feature called **overcharging**.
 
 In your inventory, right clicking with lapis lazuli on a staff (like how you would put items in a bundle) will add charges to it. When a staff is used, if it has any charge left, it will first consume it, negating other types of costs.
 
