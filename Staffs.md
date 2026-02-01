@@ -105,7 +105,9 @@ This allows you to add, edit or remove any staffs you want. Staffs will be added
 All the entries are optional, and have a default value if they are not set.
 
 `"on_shoot"` is called when the staff is used, no matter if it hits or not
+
 `"on_hit_self"` is called everytime an entity is hit, from the user
+
 `"on_hit_target"` is called everytime an entity is hit, from the hit entity
 
 ---
