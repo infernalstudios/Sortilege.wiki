@@ -4,7 +4,7 @@
 
 Recipe locks, primarily meant for pack developers, allow users to define conditions for certain recipes to be usable.
 
-When attempting to use a recipe for which conditions are not meant, the crafting table will refuse to yield a result and display a message explaining how to unlock it.
+When attempting to use a recipe for which conditions are not met, the crafting table will refuse to yield a result and display a message explaining how to unlock it.
 
 Currently, recipes can be locked behind **experience levels** or **advancements**.
 
