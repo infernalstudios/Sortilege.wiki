@@ -15,18 +15,19 @@ Below are listed all the features added by the mod, as well as their associated 
 - Enchanting
   - [Limits](Limits)
   - [Catalysts](Catalysts)
-  - [New enchantments](New-enchants)
+  - [New enchantments](New-Enchants)
 - Brewing
   - [Antidotes](Antidotes)
   - [Recipes](Brewing-recipes)
-  - [Data driven potions](Data-potions)
+  - [Data driven potions](Data-Potions)
   - [Cauldron](Cauldron)
 - Experience & Death
   - [Leveling changes](Leveling)
   - [xp keeping](xp-keeping)
   - [Better keepInventory](Keepinv)
-  - [Recipe locks](Recipe-locks)
+  - [Recipe locks](Recipe-Locks)
 - Equipment
   - [Staffs](Staffs)
+    - [Editing the staff list](Staff-Configuration)
   - [Misc](Misc)
 
