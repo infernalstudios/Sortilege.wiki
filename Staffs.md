@@ -101,7 +101,8 @@ With the default configs, you will have access to staffs made of **wood**, **sto
   
   // Defines custom cost and overcharge behavior. Optional, unless the staff type requires it.
   "cost": {
-    // Custom overcharge logic. If absent, the defaults will be used. If empty, prevents overcharge for this staff. If contains at least a key, partly overrides the defaults for this staff.
+    // Custom overcharge logic. Follows the same rules and keys as the default overcharge option.
+    //   If absent, the defaults will be used. If empty, prevents overcharge for this staff. If contains at least a key, partly overrides the defaults for this staff.
     "overcharge": {
       "bar_color": "#ff0000"
     },
