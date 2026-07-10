@@ -6,9 +6,10 @@ Staffs are a new tiered tool type added to the game. They serve as a middle grou
 
 They have a limited range and the higher tier ones can pierce through multiple foes, but go on a cooldown after they are used.
 
-Depending on the configuration used, staffs can be set to require and use experience when shot. This can be enabled on a per staff basis or for all of them.
+Staffs can be set to require and consume various resources to be used. Most of the default ones use **experience**, but a lot more options are available.
+Read [this page](Staff-Configuration) for more info.
 
-Sortilege adds several enchantments that can be applied to staffs. Look at [this page](New-enchants) to learn more.
+Sortilege adds several enchantments that can be applied to staffs. Look at [this page](New-Enchants) to learn more.
 
 ## Cosmetic
 
@@ -20,139 +21,209 @@ Staffs tagged as `sortilege:staffs/no_dye_overlay` will not have their texture a
 
 ## Overcharge
 
-As said above, staffs consume durability and/or experience when used. As a player, if you do not want to play this way, you can use a feature called **overcharging**.
+As said above, staffs consume durability and possibly other resources when used. As a player, if you do not want to play this way, you can use a feature called **overcharging**.
 
 In your inventory, right clicking with lapis lazuli on a staff (like how you would put items in a bundle) will add charges to it. When a staff is used, if it has any charge left, it will first consume it, negating other types of costs.
 
-- `equipment.staffs.overcharge.max_overcharge`
+Overcharging configs can be set on a per staff basis. Any staff that does not provide custom overcharging logic will fall back to the following defaults:
 
-Positive integer. How many charges any staff can hold at once. Further overcharging will be prevented.
+- `sortilege-staffs:overcharge.max`
+
+Positive integer. How many charges a staff can hold at once. Further overcharging will be prevented.
 
 Set to 0 to disable overcharging as a whole.
 
-- `equipment.staffs.overcharge.bar_color`
+- `sortilege-staffs:overcharge.bar_color`
 
 Hexadecimal formatted number, representing an rgb color. Which color the bar showing overcharge should be.
 
 This bar is visible below the durability bar.
 
-- `equipment.staffs.overcharge.free_durability`
+- `sortilege-staffs:overcharge.ignore_durability`
 
 Boolean. If true, overcharged staffs will not be damaged on use.
 
-- `equipment.staffs.overcharge.free_experience`
+- `sortilege-staffs:overcharge.ignore_resource`
 
-Boolean. If true, overcharged staffs will not consume nor require xp to use.
+Boolean. If true, overcharged staffs will neither consume nor require a resource to use.
 
-*By setting this to true and giving staffs a ridiculously high experience cost, you can get overcharging to act as a mana bar, since staffs won't be usable without it.*
+- `sortilege-staffs:overcharge.required`
 
-- `equipment.staffs.overcharge.ingredients`
+Boolean. If true, staffs won't be able to be used if they are not overcharged.
+
+*Using this, you can technically create a custom mana system.*
+
+- `sortilege-staffs:overcharge.ingredients`
 
 Map of item ids to integers. Items whose id is in this will be usable to overcharge staffs, and the associated number is how much overcharge they give.
 
 ## Configuration
 ### 1. Config file
 
-With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the configuration file, with this format (such an object must be added to the `equipment.staffs.entries` * option):
+With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the staff configuration file, with this format (such an object must be added to the `entries` * list):
 
 ```json
 {
-  // Main key of the staff. Will be used as its item id in game
-  // Must be a valid minecraft id (only lowercase letters and _). Be wary of duplicate entries
-  "example_staff": {
-    // Sets the repair material and the durability if not set
-    // Must be one of WOOD, STONE, IRON, GOLD, DIAMOND, NETHERITE
-    "tier": "GOLD",
-    // Staff's enchantability on the Enchanting Table. Defaults to the tier's
-    "enchantability": 22,
-    // Half hearts of damage the staff deals
-    "damage": 5,
-    // Maximal number of targets the staff can pierce through
-    "pierce": 2,
-    // Range of the staff, in half blocks
-    "range": 10,
-    // Durability of the staff. Defaults to tier's
-    "durability": 512,
-    // Item to be used to repair the staff. Defaults to the tier's
-    "repair_item": "minecraft:obsidian",
-    // Amount of ticks to wait for between each shots
-    "cooldown": 20,
-    // Amount of ticks of casting to shoot. Defaults to default_charge_time
-    "charge_time": 1,
-    // Amount of xp points needed to shoot. Defaults to default_xp_cost
-    "xp_cost": 0,
-    // Custom RGB colors to be used for the staff's beam. If unset, the beam will be white unless the staff has enchantments
-    // Must be a list of triples, with values ranging from 0 to 1
-    "beam_color": [
-      [0.5, 0, 0],
-      [0, 0.5, 0],
-      [0, 0, 0.5]
-    ],
-    // Whether the staff is resistant to fire like Netherite items. Defaults to false
-    "fire_res": true,
-    // Mod needed to be loaded for the staff to appear in game. Defaults to minecraft
-    "dependency": "nah",
-    // Commands to be run when using the staff
-    "on_shoot": "/give @s minecraft:lapis_lazuli",
-    "on_hit_self": "/effect give @s minecraft:regeneration",
-    "on_hit_target": "/tp @s ~ ~2 ~"
-  }
+  // Staff id. Must only contain lowercase letters and underscores. Used for registry, make sure all staffs are unique or the game will fail to load!
+  "id": "example_staff",
+  // Used to sort staffs in the creative inventory. Lower values means they'll be put sooner in the list. Leaving this blank will force the staff to be last.
+  "sort_index": 42,
+  // Staff type. Defines resource used as well as some other available parameters and behavior. Read [this](Staff-Configuration) for avalaible types.
+  "type": "sortilege:experience",
+  // A mod id which must be loaded for this staff to be registered. Leaving this blank defaults to always loaded.
+  "dependency": "sortilege",
+  
+  // Main properties. Required.
+  "properties": {
+    // Defines a parent vanilla tier to pull fireproof, durability, repair_material and enchantability from. Optional.
+    "parent": "GOLD",
+    
+    // If true, the staff item will be immune to fire like Netherite items. Defaults to false.
+    "fireproof": false,
+    // Number of uses before the staff breaks. Required, unless you set a parent tier.
+    "durability": 112,
+    // An item id or tag id for this staff's repair material. Defaults to none, or the parent's if set.
+    "repair_material": "minecraft:obsidian",
+    // Higher values mean higher chances to get good enchantments in a table.
+    "enchantability": 18,
+    
+    // Half hearts of damage dealt when hitting an entity with the staff's beam. Can be decimal.
+    "damage": 4,
+    // Maximal number of entities that can be hit in a single shot.
+    "piercing": 3,
+    // Range for the staff's beam, in blocks.
+    "range": 12,
+    // Number of ticks RMB must be held to fire. Can't be lower than 1.
+    "charge_time":1,
+    // Number of ticks to wait between shots.
+    "cooldown": 30
+  },
+  
+  // Defines custom cost and overcharge behavior. Optional, unless the staff type requires it.
+  "cost": {
+    // Custom overcharge logic. If absent, the defaults will be used. If empty, prevents overcharge for this staff. If contains at least a key, partly overrides the defaults for this staff.
+    "overcharge": {
+      "bar_color": "#ff0000"
+    },
+    // This field is required by the sortilege:experience staff type.
+    "value": 4
+  },
+  
+  // Defines custom effects and behavior. Optional.
+  "effects": {
+    // Optional, and every command is too
+    "commands": {
+      // Command to fire when the staff is used, @s being the user.
+      "on_shoot": "/give @s minecraft:diamond",
+      // Command to fire every time an entity is hit by the beam, @s being the user.
+      "on_hit_self": "/effect give @s minecraft:regeneration",
+      // Command to fire every time an entity is hit by the beam, @s being the target.
+      "on_hit_target": "/tp @s ~ ~2 ~"
+    },
+    
+    // Sets built in enchantments for this staff. Values must be formatted as "namespace:enchantment": level. Optional.
+    "enchants": {
+      "sortilege:push": 2
+    }
+  },
+  
+  // Defines cosmetic effects. Optional.
+  "display": {
+    // Sets the particle used for the beam. Do keep in mind colors and velocity are the same thing according to minecraft, so be sure to set colors to #000000 if you use a non colorable particle. Optional, defaults to "sortilege:wisp".
+    "particle": "sortilege:wisp",
+    // Sets the sound played when the staff is used. Optional, defaults to "minecraft:block.amethyst_block.hit".
+    "sound": "minecraft:block.amethyst_block.hit",
+    // Sets custom beam colors for the staff. Each entry must be formatted as an hexadecimal color, and each particle will use a random one from the list.
+    "colors": [
+      "#ff0000",
+      "#ffff00"
+    ]
+  },
+  
+  // List of recipe ids which should be disabled if the staff fails to load (be it for a missing dependency or other error). Only useful to prevent log spam.
+  "recipes": [
+    "sortilege:staff/example_staff"
+  ]
 }
 ```
 
-This allows you to add, edit or remove any staffs you want. Staffs will be added to creative tabs in the same order they are put in this list. Please feel absolutely free to obliterate the default staffs to make your own. They are how I personally play, but I am aware some people would want staffs made of amethyst, lapis and emerald, for instance.
-
-All the entries are optional, and have a default value if they are not set.
-
-`"on_shoot"` is called when the staff is used, no matter if it hits or not
-
-`"on_hit_self"` is called everytime an entity is hit, from the user
-
-`"on_hit_target"` is called everytime an entity is hit, from the hit entity
+This allows you to add, edit or remove any staffs you want. Staffs will be added to creative tabs according to their `sort_index`, in ascending order. Please feel absolutely free to obliterate the default staffs to make your own. They are how I personally play, but I am aware some people would want staffs made of amethyst, lapis and emerald, for instance.
 
 ---
 
-Here is an example of `equipment.staff.entries` keeping the netherite staff, changing the beam color of the diamond one to be blue, and adding one made of amethyst:
+Here is an example of `entries` keeping the netherite staff, changing the beam color of the diamond one to be blue, and adding one made of amethyst:
 
 ```json
 "entries": [
   {
-    "amethyst_staff": {
-      "tier": "IRON",
+    "id": "diamond_staff",
+    "sort_index": 50,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "DIAMOND",
       "damage": 5,
-      "pierce": 2,
-      "range": 10,
-      "cooldown": 20
-    }
-  },
-  {
-    "diamond_staff": {
-      "tier": "DIAMOND",
-      "damage": 5,
-      "pierce": 2,
+      "piercing": 2,
       "range": 12,
-      "cooldown": 15,
-      "beam_color": [
-        [0.5, 0.5, 1]
-      ],
-    }
+      "cooldown": 20
+    },
+    "cost": {
+      "value": 3
+    },
+    "display": {
+      "colors": [
+        "#0000ff"
+      ]
+    },
+    "recipes": [
+      "sortilege:staff/diamond_staff"
+    ]
   },
   {
-    "netherite_staff": {
-      "tier": "NETHERITE",
+    "id": "amethyst_staff",
+    "sort_index": 45,
+    "type": "sortilege:experience",
+    "properties": {
+      "durability": 351,
+      "repair_material": "minecraft:amethyst_shard",
+      "enchantability": 26,
+
+      "damage": 5,
+      "piercing": 2,
+      "range": 10,
+      "cooldown": 25
+    },
+    "cost": {
+      "value": 4
+    },
+    "recipes": [
+      "sortilege:staff/amethyst_staff"
+    ]
+  },
+  {
+    "id": "netherite_staff",
+    "sort_index": 60,
+    "type": "sortilege:experience",
+    "properties": {
+      "parent": "NETHERITE",
       "damage": 6,
-      "pierce": 3,
+      "piercing": 3,
       "range": 16,
-      "fire_resistant": true,
-      "cooldown": 20
-    }
+      "cooldown": 25,
+      "fireproof": true
+    },
+    "cost": {
+      "value": 4
+    },
+    "recipes": [
+      "sortilege:staff/netherite_staff"
+    ]
   }
 ]
 ```
 
 ### 2. Assets
 
-From version 1.7 and upwards, you only need to provide Sortilege with the texture of your staffs. Models and translations will be handled automatically, but you can make custom ones if you want your staffs to look or read differently from the defaults.
+From version 7.0 and upwards, you only need to provide Sortilege with the texture of your staffs. Models and translations will be handled automatically, but you can make custom ones if you want your staffs to look or read differently from the defaults.
 
 ---
 
