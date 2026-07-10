@@ -186,7 +186,6 @@ Here is an example of `entries` keeping the netherite staff, changing the beam c
       "durability": 351,
       "repair_material": "minecraft:amethyst_shard",
       "enchantability": 26,
-
       "damage": 5,
       "piercing": 2,
       "range": 10,
