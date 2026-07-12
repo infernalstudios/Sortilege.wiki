@@ -86,7 +86,7 @@ This model must be a valid item model json file.
 
 > For splash/lingering potions, the model will be searched in the subfolder splash/lingering.
 >
-> For example, the potion item containing `minecraft:long_poison` will look for `assets/minecraft/models/potions/long_poison.json`, while the splash potion item containing that same potion will look for `assets/minecraft/models/potions/splash/long_posion.json`
+> For example, the potion item containing `minecraft:long_poison` will look for `assets/minecraft/models/potions/long_poison.json`, while the splash potion item containing that same potion will look for `assets/minecraft/models/potions/splash/long_poison.json`
 
 If such a model exists and is found, it will be used in place of the default vanilla one.
 
