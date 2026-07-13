@@ -73,7 +73,7 @@ This can be used to create staffs that consume any item as ammunition, allowing 
 
 ***
 
-### Botania Mana
+### **Botania** Mana
 
 **Type**: `botania:mana`
 
@@ -96,7 +96,7 @@ If `allow_mana_burst` is true, a **Lens** can be equipped on the staff by combin
 
 ***
 
-### Spell Engine Runes
+### **Spell Engine** Runes
 
 **Type**: `spell_engine:rune`
 
@@ -117,21 +117,44 @@ Technically an Ammo staff, but integrates further with Spell Engine and Spell Po
 
 ***
 
-Origins Resource Staffs
+### **Origins** Resource
 
-Type: origins:resource
+**Type**: `origins:resource`
 
-Origins staffs consume a custom Origins resource instead of experience.
+**Class**: [OriginsStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/OriginsStaffItem.java)
 
-Cost
-Field	Description
-resource	Origins resource identifier to consume.
-value	Amount of resource consumed per shot.
-Goety Soul Energy Staffs
+Consumes an Origin resource when fired. Also prevents users who do not have said resource to fire, effectively locking the staff behind some origins.
 
-Type: goety:soul_energy
+> Cost
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `value` | int (required) | Amount consumed per shot. |
+> | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
 
-Goety staffs consume Soul Energy provided by Goety.
+***
+
+### **Goety** Soul Energy
+
+**Type**: `goety:soul_energy`
+
+**Class**: [GoetyStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/GoetyStaffItem.java)
+
+Consumes soul energy from held totems when fired.
+
+> Cost
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `value` | int (required) | Soul Energy consumed per shot. |
+> | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
+
+> Effects
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `spell_type` | string, representing a Goety spell type (optional, defaults to NONE) | Spell Type used for the staff. Affects attributes, cost and cooldown. If NONE is used, the staff will dynamically change type based on its elemental enchantments. |
+> | | | Brazier -> NETHER |
+> | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
+
+***
 
 Cost
 Field	Description
