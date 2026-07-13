@@ -155,7 +155,7 @@ Brazier -> NETHER
 Blizzard -> FROST
 Blast -> Geomancy
 Blitz -> STORM
-Blessing -> NECROMANCY
+Blessing -> NECROMANCY |
 > | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
 
 ***
