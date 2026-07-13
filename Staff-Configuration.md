@@ -145,13 +145,13 @@ Consumes soul energy from held totems when fired.
 > | Field   | Type           | Description |
 > | ------- | -------------- | ----------- |
 > | `value` | int (required) | Soul Energy consumed per shot. |
-> | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
+> | `resource` | string, representing an origins power id (required) | Power defining the resource to be used when firing. |
 
 > Effects
 > | Field   | Type           | Description |
 > | ------- | -------------- | ----------- |
-> | `spell_type` | string, representing a Goety spell type (optional, defaults to NONE) | Spell Type used for the staff. Affects attributes, cost and cooldown. If NONE is used, the staff will dynamically change type based on its elemental enchantments. |
-> | | | Brazier -> NETHER |
+> | `spell_type` | string, representing a Goety spell type (optional, defaults to NONE) | Spell Type used for the staff. Affects attributes, cost and cooldown. If NONE is used, the staff will dynamically change type based on its elemental enchantments.
+Brazier -> NETHER
 > | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
 
 ***
