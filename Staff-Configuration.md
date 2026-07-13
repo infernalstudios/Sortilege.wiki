@@ -156,22 +156,34 @@ Consumes soul energy from held totems when fired.
 > | | | Blast -> GEOMANCY |
 > | | | Blitz -> STORM |
 > | | | Blessing -> NECROMANCY |
-> | `resource` | string, representigng an origins power id (required) | Power defining the resource to be used when firing. |
+> | `persists` | boolean (optional, defaults to false) | If true, the staff will persist in a broken state when out of durability, like Goety's dark tools. |
 
 ***
 
-Cost
-Field	Description
-value	Soul Energy consumed per shot.
-Effects
-Field	Description
-spell_type	Spell category used by Goety integration.
-persists	Determines whether certain Goety spell effects remain active after casting.
-Electroblob Mana Staffs
+### **Electroblob's Wizardry** Mana
 
-Type: ebwizardry:mana
+**Type**: `ebwizardry:mana`
 
-Electroblob Wizardry staffs use Wizardry's mana system and support upgrade-based scaling.
+**Class**: [ElectroblobStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/ElectroblobStaffItem.java)
+
+Consumes Wizardry's mana system when fired and support most wand upgrades.
+
+> Cost
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `value` | int (required) | Mana consumed per shot. |
+
+> Effects
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `upgrades.max` | int (optional, defaults to 1) | Maximal amount of upgrade levels applicable to this staff. |
+> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
+> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
+> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
+> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
+> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
+
+***
 
 Cost
 Field	Description
