@@ -231,6 +231,7 @@ The following stage names may be used inside of `properties`, `cost`, `effects` 
 - `exposed`
 - `weathered`
 - `oxidized`
+
 Any values that is not overridden will continue using the shared values defined for the staff.
 
 ***
