@@ -191,60 +191,54 @@ Consumes Wizardry's mana when fired and support most wand upgrades.
 
 **Class**: [AffinityStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/AffinityStaffItem.java)
 
-Consumes Affinity's aethum when fired. Damage also slightly 
+Consumes Affinity's aethum when fired. Damage also varies slightly depending on world aethum levels.
 
 > Cost
 > | Field   | Type           | Description |
 > | ------- | -------------- | ----------- |
 > | `value` | int (required) | Mana consumed per shot. |
 
-Affinity Aethum Staffs
+> Effects
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `aethum_damage_multiplier` | float (optional, defaults to 0.25) | Strength of world aethum damage modification. Effective multiplier will range from (1-x) to (1+x), so setting this to 0 disables damage variation. |
 
-Type: affinity:aethum
+### **Feathers**
 
-Affinity staffs consume Aethum instead of experience.
+**Type**: `feathers:feathers`
 
-Cost
-Field	Description
-value	Aethum consumed per shot.
-Effects
-Field	Description
-aethum_damage_multiplier	Modifies damage based on available Aethum.
-Feathers Staffs
+**Class**: [FeathersStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/FeathersStaffItem.java)
 
-Type: feathers:feathers
+Consumes feathers when fired.
 
-Feathers staffs consume the Feathers resource provided by the Feathers mod.
+> Cost
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `value` | int (required) | Half Feathers consumed per shot. |
 
-Cost
-Field	Description
-value	Feathers resource consumed per shot.
-Weathering Experience Staffs
+***
 
-Type: caverns_and_chasms:weathering_experience
+### Weathering Experience
 
-Weathering staffs create multiple linked staff variants representing each oxidation stage.
+**Type**: `caverns_and_chasms:weathering_experience`
 
-The following stage names may be used to override values:
+**Class**: [WeatheringExperienceStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/WeatheringExperienceStaffItem.java)
 
-unaffected
-exposed
-weathered
-oxidized
+Weathering staffs create multiple linked staff representing each oxidation stage, as well as waxed variants.
 
-Stage-specific overrides may be supplied inside:
+The following stage names may be used inside of `properties`, `cost`, `effects` and `display` to override specific values:
+- `unaffected`
+- `exposed`
+- `weathered`
+- `oxidized`
+Any values that is not overridden will continue using the shared values defined for the staff.
 
-properties
-cost
-effects
-display
+### Weathering Feathers
 
-Any values not overridden continue using the shared values defined for the staff.
+**Type**: `caverns_and_chasms:weathering_feathers`
 
-Weathering Feathers Staffs
+**Class**: [WeatheringFeathersStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/WeatheringFeathersStaffItem.java)
 
-Type: caverns_and_chasms:weathering_feathers
-
-Functions identically to Weathering Experience Staffs, but consumes the Feathers resource instead of experience.
+Functions identically to Weathering Experience staffs, but consumes feathers instead of experience.
 
 All stage override rules are identical to the experience variant.
