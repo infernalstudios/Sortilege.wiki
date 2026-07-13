@@ -69,6 +69,7 @@ With the default configs, you will have access to staffs made of **wood**, **sto
   // Used to sort staffs in the creative inventory. Lower values means they'll be put sooner in the list. Leaving this blank will force the staff to be last.
   "sort_index": 42,
   // Staff type. Defines resource used as well as some other available parameters and behavior. Read [this](Staff-Configuration) for avalaible types.
+  //   Can be a string representing a staff type, or an array of such strings. If an array is used, the first existing type will be used.
   "type": "sortilege:experience",
   // A mod id which must be loaded for this staff to be registered. Leaving this blank defaults to always loaded.
   "dependency": "sortilege",
