@@ -166,7 +166,7 @@ Consumes soul energy from held totems when fired.
 
 **Class**: [ElectroblobStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/ElectroblobStaffItem.java)
 
-Consumes Wizardry's mana system when fired and support most wand upgrades.
+Consumes Wizardry's mana when fired and support most wand upgrades.
 
 > Cost
 > | Field   | Type           | Description |
@@ -178,27 +178,26 @@ Consumes Wizardry's mana system when fired and support most wand upgrades.
 > | ------- | -------------- | ----------- |
 > | `upgrades.max` | int (optional, defaults to 1) | Maximal amount of upgrade levels applicable to this staff. |
 > | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
-> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
-> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
-> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
-> | `upgrades.range_per_level` | int (optional, defaults to 4) | Extra range per Range Upgrade level. |
+> | `upgrades.cooldown_per_level` | float (optional, defaults to 0.1) | Extra cooldown reduction proportion per Cooldown Upgrade level. |
+> | `upgrades.siphon_per_level` | int (optional, defaults to 5) | Extra mana gain on kill per Siphon Upgrade level. |
+> | `upgrades.condenser_interval` | int (optional, defaults to 50) | Ticks to wait to get back 1 mana per Range Upgrade level. |
+> | `upgrades.storage_per_level` | float (optional, defaults to 0.15) | Extra storage proportion per Storage Upgrade level. |
 
 ***
 
-Cost
-Field	Description
-value	Mana consumed per shot.
-Effects
+### **Affinity** Aethum
 
-The following upgrade values may be configured:
+**Type**: `affinity:aethum`
 
-Field	Description
-upgrades.max	Maximum upgrade level.
-upgrades.range_per_level	Additional range gained per upgrade level.
-upgrades.cooldown_per_level	Cooldown reduction per upgrade level.
-upgrades.siphon_per_level	Additional mana siphoned per upgrade level.
-upgrades.condenser_interval	Interval used by mana condensers.
-upgrades.storage_per_level	Additional mana storage per upgrade level.
+**Class**: [AffinityStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/AffinityStaffItem.java)
+
+Consumes Affinity's aethum when fired. Damage also slightly 
+
+> Cost
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `value` | int (required) | Mana consumed per shot. |
+
 Affinity Aethum Staffs
 
 Type: affinity:aethum
