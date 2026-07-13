@@ -18,7 +18,7 @@ Below are listed all the features added by the mod, as well as their associated 
   - [New enchantments](New-Enchants)
 - Brewing
   - [Antidotes](Antidotes)
-  - [Recipes](Brewing-recipes)
+  - [Recipes](Brewing-Recipes)
   - [Data driven potions](Data-Potions)
   - [Cauldron](Cauldron)
 - Experience & Death
