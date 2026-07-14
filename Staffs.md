@@ -149,6 +149,75 @@ With the default configs, you will have access to staffs made of **wood**, **sto
 }
 ```
 
+## Properties
+
+The `properties` object controls a staff's base item stats and beam behavior.
+
+| Field | Type | Description |
+|---|---|
+| `parent` | string, one of WOOD, STONE, IRON, GOLD, DIAMOND, NETHERITE (optional) | Copies default values from a vanilla tool tier. |
+| `fireproof` | boolean, optional (defaults to false) | Whether the staff is immune to fire and lava destruction. |
+| `durability` | int, required if `parent` is not set | Maximum durability. |
+| `repair_material` | string, either an item or tag id | Item or tag used to repair the staff. |
+| `enchantability` | int, required if `parent` is not set | Vanilla enchantability value. |
+| `damage` | float, required if `parent` is not set | Staff beam damage. |
+| `piercing` | int, required | Number of targets the beam can pierce. |
+| `range` | int, required | Beam range. |
+| `charge_time` | int, optional (defaults to 1) | Use duration before the staff fires. |
+| `cooldown` | int, required | Cooldown after firing. |
+
+## Cost
+
+The `cost` object controls what the staff consumes when fired.
+
+### Overcharge
+
+| Field | Type | Description |
+|---|---|
+| `max` | int | Maximum overcharge stored. |
+| `bar_color` | string, representing an hexadecimal number | Color of the overcharge bar. |
+| `ignore_durability` | boolean | Prevent durability loss while overcharged. |
+| `ignore_cost` | boolean | Prevent the normal firing cost while overcharged. |
+| `required` | boolean | Is overcharge required to fire. |
+| `ingredients` | object{string: int} | Items that provide overcharge and the amount granted. |
+
+An empty `cost.overcharge {}` disables overcharge for this staff.
+
+## Effects
+
+### Commands
+
+| Field | Type | Description |
+|---|---|
+| `commands.on_shoot` | string, optional | Command to fire when the staff is used, @s being the user. |
+| `commands.on_hit_self` | string, optional | Command to fire every time an entity is hit by the beam, @s being the user. |
+| `commands.on_hit_target` | string, optional | Command to fire every time an entity is hit by the beam, @s being the target. |
+
+### Command placeholders
+
+The following placeholders may be used in any command field. They are replaced with code values before the command is executed.
+
+| Placeholder | Description |
+|---|---|
+| `{direction.x}` | X component of the shooter's look direction. |
+| `{direction.y}` | Y component of the shooter's look direction. |
+| `{direction.z}` | Z component of the shooter's look direction. |
+
+### Enchants
+
+| Field | Type | Description |
+|---|---|
+| `enchants` | object{string: int} | Built-in enchantments applied to the staff. |
+
+## Display
+
+| Field | Type | Description |
+|---|---|
+| `particle` | string, representing a particle id | Beam particle. |
+| `sound` | string, representing a sound id | Firing sound. |
+| `colors` | string, representing an hexadecimal number | Beam color list. |
+| `rarity` | string, one of COMMON, UNCOMMON, RARE, EPIC | Item rarity override. |
+
 This allows you to add, edit or remove any staffs you want. Staffs will be added to creative tabs according to their `sort_index`, in ascending order. Please feel absolutely free to obliterate the default staffs to make your own. They are how I personally play, but I am aware some people would want staffs made of amethyst, lapis and emerald, for instance.
 
 ---
