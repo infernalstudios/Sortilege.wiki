@@ -27,35 +27,16 @@ In your inventory, right clicking with lapis lazuli on a staff (like how you wou
 
 Overcharging configs can be set on a per staff basis. Any staff that does not provide custom overcharging logic will fall back to the following defaults:
 
-- `sortilege-staffs:overcharge.max`
+##### Overcharge
 
-Positive integer. How many charges a staff can hold at once. Further overcharging will be prevented.
-
-Set to 0 to disable overcharging as a whole.
-
-- `sortilege-staffs:overcharge.bar_color`
-
-Hexadecimal formatted number, representing an rgb color. Which color the bar showing overcharge should be.
-
-This bar is visible below the durability bar.
-
-- `sortilege-staffs:overcharge.ignore_durability`
-
-Boolean. If true, overcharged staffs will not be damaged on use.
-
-- `sortilege-staffs:overcharge.ignore_resource`
-
-Boolean. If true, overcharged staffs will neither consume nor require a resource to use.
-
-- `sortilege-staffs:overcharge.required`
-
-Boolean. If true, staffs won't be able to be used if they are not overcharged.
-
-*Using this, you can technically create a custom mana system.*
-
-- `sortilege-staffs:overcharge.ingredients`
-
-Map of item ids to integers. Items whose id is in this will be usable to overcharge staffs, and the associated number is how much overcharge they give.
+| Field | Type | Description |
+|---|---|---|
+| `max` | int | Maximum overcharge stored. |
+| `bar_color` | string, representing an hexadecimal number | Color of the overcharge bar. |
+| `ignore_durability` | boolean | Prevent durability loss while overcharged. |
+| `ignore_cost` | boolean | Prevent the normal firing cost while overcharged. |
+| `required` | boolean | Is overcharge required to fire. *Using this, you can technically create a custom mana system.* |
+| `ingredients` | object{string: int} | Map of item ids to integers. Items whose id is in this will be usable to overcharge staffs, and the associated number is how much overcharge they give. |
 
 ## Configuration
 ### 1. Config file
