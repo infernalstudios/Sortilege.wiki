@@ -215,7 +215,7 @@ The following placeholders may be used in any command field. They are replaced w
 |---|---|---|
 | `particle` | string, representing a particle id | Beam particle. |
 | `sound` | string, representing a sound id | Firing sound. |
-| `colors` | string, representing an hexadecimal number | Beam color list. |
+| `colors` | list{string}, each element representing an hexadecimal number | Beam color list. |
 | `rarity` | string, one of COMMON, UNCOMMON, RARE, EPIC | Item rarity override. |
 
 This allows you to add, edit or remove any staffs you want. Staffs will be added to creative tabs according to their `sort_index`, in ascending order. Please feel absolutely free to obliterate the default staffs to make your own. They are how I personally play, but I am aware some people would want staffs made of amethyst, lapis and emerald, for instance.
