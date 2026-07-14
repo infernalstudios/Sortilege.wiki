@@ -218,6 +218,22 @@ Consumes feathers when fired.
 
 ***
 
+### **Team Reborn** Energy
+
+**Type**: `reborncore:energy`
+
+**Class**: [RebornEnergyStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/RebornEnergyStaffItem.java)
+
+Consumes RebornCore's energy when fired, and stores energy on itself instead of durability.
+
+> Cost
+> | Field   | Type           | Description |
+> | ------- | -------------- | ----------- |
+> | `energy` | int (required) | Energy consumed per shot. |
+> | `energy_transfer_rate` | int (optional, defaults to 64) | Energy transfered from batteries each tick. |
+
+***
+
 ### Weathering Experience
 
 **Type**: `caverns_and_chasms:weathering_experience`
