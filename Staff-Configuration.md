@@ -73,7 +73,7 @@ This can be used to create staffs that consume any item as ammunition, allowing 
 
 ***
 
-### **Botania** Mana
+### [Botania](https://modrinth.com/mod/botania) Mana
 
 **Type**: `botania:mana`
 
@@ -96,7 +96,7 @@ If `allow_mana_burst` is true, a **Lens** can be equipped on the staff by combin
 
 ***
 
-### **Spell Engine** Runes
+### [Spell Engine](https://modrinth.com/mod/spell-engine) Runes
 
 **Type**: `spell_engine:rune`
 
@@ -117,7 +117,7 @@ Technically an Ammo staff, but integrates further with Spell Engine and Spell Po
 
 ***
 
-### **Origins** Resource
+### [Origins](https://modrinth.com/mod/origins) Resource
 
 **Type**: `origins:resource`
 
@@ -133,7 +133,7 @@ Consumes an Origin resource when fired. Also prevents users who do not have said
 
 ***
 
-### **Goety** Soul Energy
+### [Goety](https://modrinth.com/mod/goety) Soul Energy
 
 **Type**: `goety:soul_energy`
 
@@ -160,7 +160,7 @@ Consumes soul energy from held totems when fired.
 
 ***
 
-### **Electroblob's Wizardry** Mana
+### [Electroblob's Wizardry](https://modrinth.com/mod/electroblobs-wizardry-redux) Mana
 
 **Type**: `ebwizardry:mana`
 
@@ -185,7 +185,7 @@ Consumes Wizardry's mana when fired and support most wand upgrades.
 
 ***
 
-### **Affinity** Aethum
+### [Affinity](https://modrinth.com/mod/affinity) Aethum
 
 **Type**: `affinity:aethum`
 
@@ -203,7 +203,7 @@ Consumes Affinity's aethum when fired. Damage also varies slightly depending on 
 > | ------- | -------------- | ----------- |
 > | `aethum_damage_multiplier` | float (optional, defaults to 0.25) | Strength of world aethum damage modification. Effective multiplier will range from (1-x) to (1+x), so setting this to 0 disables damage variation. |
 
-### **Feathers**
+### [Feathers](https://modrinth.com/mod/feathers)
 
 **Type**: `feathers:feathers`
 
@@ -218,7 +218,7 @@ Consumes feathers when fired.
 
 ***
 
-### **Team Reborn** Energy
+### [Team Reborn](https://modrinth.com/mod/reborncore) Energy
 
 **Type**: `reborncore:energy`
 
@@ -234,7 +234,7 @@ Consumes RebornCore's energy when fired, and stores energy on itself instead of 
 
 ***
 
-### Weathering Experience
+### Weathering Experience ([Caverns & Chasms](https://modrinth.com/mod/caverns-and-chasms))
 
 **Type**: `caverns_and_chasms:weathering_experience`
 
@@ -252,12 +252,12 @@ Any values that is not overridden will continue using the shared values defined 
 
 ***
 
-### Weathering Feathers
+### Weathering [Feathers](https://modrinth.com/mod/feathers) ([Caverns & Chasms](https://modrinth.com/mod/caverns-and-chasms))
 
 **Type**: `caverns_and_chasms:weathering_feathers`
 
 **Class**: [WeatheringFeathersStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff/WeatheringFeathersStaffItem.java)
 
-Functions identically to Weathering Experience staffs, but consumes feathers instead of experience.
+Functions identically to Weathering Experience staffs, but consumes feathers instead of experience. Requires both Caverns & Chasms and Feathers to be loaded.
 
 All stage override rules are identical to the experience variant.
