@@ -281,7 +281,8 @@ repositories {
 }
 
 dependencies {
-  modCompileOnly "maven.modrinth:sortilege:9.0"  // Select the version you want
+  modCompileOnly "maven.modrinth:sollib:fabric-1.20.1-1.1"  // SolLib is required for the @Dependency annotation
+  modCompileOnly "maven.modrinth:sortilege:9.0"
 }
 ```
 
@@ -326,3 +327,5 @@ Create a file at `resources/META-INF/services/net.lyof.sortilege.item.staff.ISta
 ```
 your.mods.package.path.MyCustomStaffItem$Reader
 ```
+
+If you have several staff types, put all the readers in the same file, simply have each on its own line.
