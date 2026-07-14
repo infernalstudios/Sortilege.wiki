@@ -173,7 +173,7 @@ The `cost` object controls what the staff consumes when fired.
 ### Overcharge
 
 | Field | Type | Description |
-|---|---|
+|---|---|---|
 | `max` | int | Maximum overcharge stored. |
 | `bar_color` | string, representing an hexadecimal number | Color of the overcharge bar. |
 | `ignore_durability` | boolean | Prevent durability loss while overcharged. |
@@ -188,7 +188,7 @@ An empty `cost.overcharge {}` disables overcharge for this staff.
 ### Commands
 
 | Field | Type | Description |
-|---|---|
+|---|---|---|
 | `commands.on_shoot` | string, optional | Command to fire when the staff is used, @s being the user. |
 | `commands.on_hit_self` | string, optional | Command to fire every time an entity is hit by the beam, @s being the user. |
 | `commands.on_hit_target` | string, optional | Command to fire every time an entity is hit by the beam, @s being the target. |
@@ -206,13 +206,13 @@ The following placeholders may be used in any command field. They are replaced w
 ### Enchants
 
 | Field | Type | Description |
-|---|---|
+|---|---|---|
 | `enchants` | object{string: int} | Built-in enchantments applied to the staff. |
 
 ## Display
 
 | Field | Type | Description |
-|---|---|
+|---|---|---|
 | `particle` | string, representing a particle id | Beam particle. |
 | `sound` | string, representing a sound id | Firing sound. |
 | `colors` | string, representing an hexadecimal number | Beam color list. |
