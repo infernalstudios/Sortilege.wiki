@@ -27,8 +27,6 @@ In your inventory, right clicking with lapis lazuli on a staff (like how you wou
 
 Overcharging configs can be set on a per staff basis. Any staff that does not provide custom overcharging logic will fall back to the following defaults:
 
-##### Overcharge
-
 | Field | Type | Description |
 |---|---|---|
 | `max` | int | Maximum overcharge stored. |
