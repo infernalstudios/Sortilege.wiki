@@ -149,7 +149,7 @@ With the default configs, you will have access to staffs made of **wood**, **sto
 }
 ```
 
-## Properties
+#### Properties
 
 The `properties` object controls a staff's base item stats and beam behavior.
 
@@ -166,11 +166,11 @@ The `properties` object controls a staff's base item stats and beam behavior.
 | `charge_time` | int, optional (defaults to 1) | Use duration before the staff fires. |
 | `cooldown` | int, required | Cooldown after firing. |
 
-## Cost
+#### Cost
 
 The `cost` object controls what the staff consumes when fired.
 
-### Overcharge
+##### Overcharge
 
 | Field | Type | Description |
 |---|---|---|
@@ -183,9 +183,9 @@ The `cost` object controls what the staff consumes when fired.
 
 An empty `cost.overcharge {}` disables overcharge for this staff.
 
-## Effects
+#### Effects
 
-### Commands
+##### Commands
 
 | Field | Type | Description |
 |---|---|---|
@@ -203,13 +203,13 @@ The following placeholders may be used in any command field. They are replaced w
 | `{direction.y}` | Y component of the shooter's look direction. |
 | `{direction.z}` | Z component of the shooter's look direction. |
 
-### Enchants
+##### Enchants
 
 | Field | Type | Description |
 |---|---|---|
 | `enchants` | object{string: int} | Built-in enchantments applied to the staff. |
 
-## Display
+#### Display
 
 | Field | Type | Description |
 |---|---|---|
