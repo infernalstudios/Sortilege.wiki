@@ -170,18 +170,7 @@ The `properties` object controls a staff's base item stats and beam behavior.
 
 The `cost` object controls what the staff consumes when fired.
 
-##### Overcharge
-
-| Field | Type | Description |
-|---|---|---|
-| `max` | int | Maximum overcharge stored. |
-| `bar_color` | string, representing an hexadecimal number | Color of the overcharge bar. |
-| `ignore_durability` | boolean | Prevent durability loss while overcharged. |
-| `ignore_cost` | boolean | Prevent the normal firing cost while overcharged. |
-| `required` | boolean | Is overcharge required to fire. |
-| `ingredients` | object{string: int} | Items that provide overcharge and the amount granted. |
-
-An empty `cost.overcharge {}` disables overcharge for this staff.
+Overcharge settings can also be overriden for this staff only by providing an `overcharge` object. Making this object empty (`{}`) disables overcharge for this staff.
 
 #### *Effects*
 
