@@ -149,7 +149,7 @@ With the default configs, you will have access to staffs made of **wood**, **sto
 }
 ```
 
-#### Properties
+#### *Properties*
 
 The `properties` object controls a staff's base item stats and beam behavior.
 
@@ -166,7 +166,7 @@ The `properties` object controls a staff's base item stats and beam behavior.
 | `charge_time` | int, optional (defaults to 1) | Use duration before the staff fires. |
 | `cooldown` | int, required | Cooldown after firing. |
 
-#### Cost
+#### *Cost*
 
 The `cost` object controls what the staff consumes when fired.
 
@@ -183,7 +183,7 @@ The `cost` object controls what the staff consumes when fired.
 
 An empty `cost.overcharge {}` disables overcharge for this staff.
 
-#### Effects
+#### *Effects*
 
 ##### Commands
 
@@ -209,7 +209,7 @@ The following placeholders may be used in any command field. They are replaced w
 |---|---|---|
 | `enchants` | object{string: int} | Built-in enchantments applied to the staff. |
 
-#### Display
+#### *Display*
 
 | Field | Type | Description |
 |---|---|---|
@@ -305,7 +305,7 @@ To give your staff a texture, create a new resource pack, and then add the follo
 > You are allowed to take the texture of one of the base staffs and edit it, including in a public modpack, as long as you do not claim the texture your own.
 
 ---
-### *Optional:*
+#### *Optional:*
 
 `assets/sortilege/models/item/example_staff.json`
 
