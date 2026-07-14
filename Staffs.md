@@ -154,7 +154,7 @@ With the default configs, you will have access to staffs made of **wood**, **sto
 The `properties` object controls a staff's base item stats and beam behavior.
 
 | Field | Type | Description |
-|---|---|
+|---|---|---|
 | `parent` | string, one of WOOD, STONE, IRON, GOLD, DIAMOND, NETHERITE (optional) | Copies default values from a vanilla tool tier. |
 | `fireproof` | boolean, optional (defaults to false) | Whether the staff is immune to fire and lava destruction. |
 | `durability` | int, required if `parent` is not set | Maximum durability. |
@@ -193,7 +193,7 @@ An empty `cost.overcharge {}` disables overcharge for this staff.
 | `commands.on_hit_self` | string, optional | Command to fire every time an entity is hit by the beam, @s being the user. |
 | `commands.on_hit_target` | string, optional | Command to fire every time an entity is hit by the beam, @s being the target. |
 
-### Command placeholders
+##### Command placeholders
 
 The following placeholders may be used in any command field. They are replaced with code values before the command is executed.
 
