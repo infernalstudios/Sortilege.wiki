@@ -39,7 +39,9 @@ Overcharging configs can be set on a per staff basis. Any staff that does not pr
 ## Configuration
 ### 1. Config file
 
-With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the staff configuration file, with this format (such an object must be added to the `entries` * list):
+With the default configs, you will have access to staffs made of **wood**, **stone**, **iron**, **gold**, **diamond** and **netherite**. You can add or remove any staff by using the staff configuration file, with the following format (such an object must be added to the `entries` * list).
+
+This allows you to add, edit or remove any staffs you want. Staffs will be added to creative tabs according to their `sort_index`, in ascending order. Please feel absolutely free to obliterate the default staffs to make your own. They are how I personally play, but I am aware some people would want staffs made of amethyst, lapis and emerald, for instance.
 
 ```json
 {
@@ -185,8 +187,6 @@ The following placeholders may be used in any command field. They are replaced w
 | `sound` | string, representing a sound id | Firing sound. |
 | `colors` | list{string}, each element representing an hexadecimal number | Beam color list. |
 | `rarity` | string, one of COMMON, UNCOMMON, RARE, EPIC | Item rarity override. |
-
-This allows you to add, edit or remove any staffs you want. Staffs will be added to creative tabs according to their `sort_index`, in ascending order. Please feel absolutely free to obliterate the default staffs to make your own. They are how I personally play, but I am aware some people would want staffs made of amethyst, lapis and emerald, for instance.
 
 ---
 
