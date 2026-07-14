@@ -281,8 +281,48 @@ repositories {
 }
 
 dependencies {
-  modCompileOnly maven.modrinth:sortilege:9.0  // Select the version you want
+  modCompileOnly "maven.modrinth:sortilege:9.0"  // Select the version you want
 }
 ```
 
-3. Create an implementation of [IStaffEntryReader](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/staff/IStaffEntryReader.java)
+3. Create an implementation for [IStaffEntryReader](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/staff/IStaffEntryReader.java) and for [AStaffItem](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/custom/AStaffItem.java)
+
+I personally put the reader directly into the staff subclass.
+
+```java
+public class MyCustomStaffItem extends AStaffItem {
+    @Dependency(mod = "mymod:mystafftype")
+    public static class Reader implements IStaffEntryReader {
+        @Override
+        public void register(StaffEntry entry, BiConsumer<String, AStaffItem> registrar) {
+            registrar.accept(entry.getID(), new MyCustomStaffItem(entry, new Properties()));
+        }
+    }
+
+    public MyCustomStaffItem(StaffEntry entry, Properties properties) {
+        super(entry, properties);
+    }
+
+    @Override
+    public boolean hasResource(ItemStack stack, Player player) {
+        ...
+    }
+
+    @Override
+    public void consumeResource(ItemStack stack, Player player) {
+        ...
+    }
+}
+```
+
+You can override IStaffEntryReader's methods to read custom data from the staff properties json.
+
+You will also need to implement AStaffItem's `hasResource` and `consumeResource`. Don't forget to use `getCost(stack, player, originalcost)` to get the actual cost of firing your staff, in case effects applies like the Wisdom enchantment.
+
+4. Register your service
+
+Create a file at `resources/META-INF/services/net.lyof.sortilege.item.staff.IStaffEntryReader`, and simply paste your reader's full class name in there:
+
+```
+your.mods.package.path.MyCustomStaffItem$Reader
+```
