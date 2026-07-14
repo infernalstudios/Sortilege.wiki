@@ -262,6 +262,27 @@ Functions identically to Weathering Experience staffs, but consumes feathers ins
 
 All stage override rules are identical to the experience variant.
 
-# Making custom staff types
+***
+
+# Custom staff types
 
 Feel free to look at the [built-in types](https://github.com/infernalstudios/Sortilege/tree/1.20.1/src/main/java/net/lyof/sortilege/item/custom/staff) for examples on this.
+
+1. Make a java mod. This can either be a new one or added to an existing mod.
+
+2. Import Sortilege with Gradle
+
+```gradle
+repositories {
+  maven {
+    name = "Modrinth"
+    url "https://api.modrinth.com/maven"
+  }
+}
+
+dependencies {
+  modCompileOnly maven.modrinth:sortilege:9.0  // Select the version you want
+}
+```
+
+3. Create an implementation of [IStaffEntryReader](https://github.com/infernalstudios/Sortilege/blob/1.20.1/src/main/java/net/lyof/sortilege/item/staff/IStaffEntryReader.java)
