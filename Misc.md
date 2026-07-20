@@ -204,6 +204,7 @@ Its complete mechanics and configuration are documented on the [Enchantment Limi
 - [Staffs](Staffs)
 - [Staff Configuration](Staff-Configuration)
 - [Enchantment Limits](Limits)
+- [Knowledge](Knowledge)
 - [New Enchantments](New-Enchants)
 - [Antidotes](Antidotes)
 - [Potion Data](Data-Potions)
