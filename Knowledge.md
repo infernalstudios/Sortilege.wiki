@@ -1,3 +1,9 @@
+< [Back to homepage](Home)
+
+***
+
+In an attempt to tie enchanting more into progression and exploration, Sortilege adds a knowledge system to the enchanting table. Go on adventures, find enchanted loot, and learn from it to improve your own equipment!
+
 ## Knowledge Book
 
 The Knowledge Book records enchantments discovered from loot.
