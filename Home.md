@@ -31,3 +31,7 @@ Below are listed all the features added by the mod, as well as their associated 
     - [Editing the staff list](Staff-Configuration)
   - [Misc](Misc)
 
+***
+
+Huge thanks to Xevaryth for writing part of this wiki.
+
