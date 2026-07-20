@@ -14,6 +14,7 @@ Below are listed all the features added by the mod, as well as their associated 
 
 - Enchanting
   - [Limits](Limits)
+  - [Knowledge](Knowledge)
   - [Catalysts](Catalysts)
   - [New enchantments](New-Enchants)
 - Brewing
