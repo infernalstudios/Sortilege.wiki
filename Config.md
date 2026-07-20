@@ -6,11 +6,14 @@ Most features use one of the following two ways to handle configuration. To see 
 
 ## Config file
 
-From your Minecraft directory, go to `config/`, and then open `sortilege.json` to access the main config file.
+From 9.0, configs can be accessed from the mod menu thanks to Sol, and edited directly here.
+
+From your Minecraft directory, go to `config/`, and then open `sortilege.sol.json` to access the main config file.
+`sortilege-staffs.sol.json` is the staff specific config file.
 
 Most of the configuration will be done in here, and as such most pages will mention it as the *config file*.
 
-This file works just like your average `.json` file, excepts it supports comments by starting a line with `//`. The default file has comments above almost every option to explain how to edit it. You can remove them or add your own without an issue.
+This file works almost like your average `.json` file, except it supports comments by starting a line with `//`. The default file has comments above almost every option to explain how to edit it. You can remove them or add your own without an issue.
 
 To generate this file, run your game with Sortilege in your `mods/` folder.
 To apply changes you made, simply restart your game or type `/reload` in the in game chat. A few options will need the full restart, but most of them will take effect right away.
